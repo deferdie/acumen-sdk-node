@@ -4,6 +4,17 @@
   "description": "Acumen Logs AI monitoring SDK for Node.js and browser feedback tracking",
   "type": "module",
   "main": "./src/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deferdie/acumen-sdk-node.git"
+  },
+  "homepage": "https://www.acumenlogs.com/docs/1.0/ai-monitoring-sdks",
+  "bugs": {
+    "url": "https://github.com/deferdie/acumen-sdk-node/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
     ".": {
       "import": "./src/index.js",
