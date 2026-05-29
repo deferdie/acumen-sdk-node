@@ -44,5 +44,8 @@
     "llm",
     "observability"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@acumenlogs/sdk": "^1.0.0"
+  }
 }
