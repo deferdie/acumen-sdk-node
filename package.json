@@ -1,0 +1,37 @@
+{
+  "name": "@acumenlogs/sdk",
+  "version": "1.0.0",
+  "description": "Acumen Logs AI monitoring SDK for Node.js and browser feedback tracking",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    },
+    "./browser": {
+      "import": "./src/browser/index.js",
+      "types": "./src/browser/index.d.ts"
+    },
+    "./browser/react": {
+      "import": "./src/browser/react.js",
+      "types": "./src/browser/react.d.ts"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/browser.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "acumenlogs",
+    "ai-monitoring",
+    "llm",
+    "observability"
+  ],
+  "license": "MIT"
+}
